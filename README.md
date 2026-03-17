@@ -1,6 +1,18 @@
 # Hi, I'm Swarali 👋
 
-Full Stack .NET Developer with 8 years of experience building enterprise-grade web applications across the **Auto Lending** and **Retirement Services** domains. Currently based in Bristol, UK.
+Full Stack .NET Developer with 8 years of experience designing and delivering enterprise-grade 
+web applications across the **Auto Lending** and **Retirement Services** domains. I specialise 
+in modernising legacy systems — migrating ageing desktop and web applications to clean, scalable 
+microservices architectures using **ASP.NET Core**, **C#**, **React**, **Next.js**, and **Azure**. 
+I've worked across the full delivery lifecycle, from requirements discovery and high-level 
+architecture design through to building end-to-end **CI/CD pipelines** (Azure DevOps, Jenkins, 
+Docker) and leading production deployments with zero-downtime rollouts. On the leadership side, 
+I've led Agile teams as a Technical Consultant — conducting technical interviews, mentoring 
+developers, driving code reviews, and translating complex requirements into actionable 
+engineering decisions. I take pride in writing clean, SOLID, maintainable code and have a 
+strong track record of delivering projects that improve both developer productivity and 
+end-user experience. Currently based in Bristol, UK, contributing to a large-scale platform 
+migration at OpusApeiro.
 
 ---
 
@@ -10,16 +22,25 @@ Full Stack .NET Developer with 8 years of experience building enterprise-grade w
 `C#` `ASP.NET Core` `.NET 8` `Web API` `MVC` `Entity Framework` `Dapper` `LINQ`
 
 **Frontend**
-`React JS` `Next.js` `JavaScript` `HTML` `CSS` `jQuery`
+`React JS` `Next.js` `JavaScript` `HTML` `CSS` `jQuery` `Material UI`
 
 **Database**
-`SQL Server`
+`SQL Server` `SSMS` `LINQ to SQL`
+
+**Testing & Quality**
+`xUnit` `NUnit` `Moq` `TDD` `Unit Testing` `Swagger / OpenAPI`
 
 **Cloud & DevOps**
-`Azure` *(Microsoft Certified: Azure Fundamentals)* · `Azure DevOps` · `Docker` · `Jenkins` · `CI/CD Pipelines`
+`Azure` *(Microsoft Certified: Azure Fundamentals)* · `Azure DevOps` · `Application Insights` · `Docker` · `Jenkins` · `CI/CD Pipelines`
 
-**Tools**
-`Visual Studio` `VS Code` `Postman` `Jira` `Git` `Bitbucket` `TFS`
+**Package & Dependency Management**
+`NuGet` `npm`
+
+**Tools & Productivity**
+`Visual Studio` `VS Code` `Postman` `Jira` `Confluence` `Swagger UI`
+
+**Version Control & Collaboration**
+`Git` `GitHub` `Bitbucket` `TFS` `Pull Requests` `Code Reviews`
 
 ---
 
